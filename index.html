@@ -26,12 +26,12 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{
 <body id="top">
 <a class="skip" href="#main"><span class="ja">本文へ</span><span class="en" lang="en">Skip to main content</span></a>
 <header><div class="shell nav">
-<a class="brand" href="#top" aria-label="いぬは Products"><img class="brand-icon" src="/assets/inuha-brand-icon.png" width="256" height="256" alt=""><span>いぬは<small>Products</small></span></a>
+<a class="brand" href="#top" aria-label="いぬは Products"><img class="brand-icon" src="/assets/inuha-brand-icon.png" width="256" height="256" alt=""><span><span class="ja">いぬは</span><span class="en" lang="en">INUHA</span><small>Products</small></span></a>
 <nav class="nav-actions" aria-label="Main navigation"><a href="#apps"><span class="ja">アプリ</span><span class="en" lang="en">Apps</span></a><a class="support-nav" href="#support"><span class="ja">サポート</span><span class="en" lang="en">Support</span></a><button type="button" id="language" class="lang" aria-label="Switch to English">EN</button></nav>
 </div></header>
 <main class="shell" id="main">
 <section class="hero" aria-labelledby="headline">
-<div><p class="kicker">Independent app studio · Japan</p><h1 id="headline"><span class="ja">日々を、<br>ちょっと楽しく。</span><span class="en" lang="en">A little more joy,<br>every day.</span></h1><p><span class="ja">いぬは Productsは、日々の暮らしに寄り添うアプリや、遊び心のある作品をつくる個人開発ブランドです。</span><span class="en" lang="en">いぬは Products is an independent developer creating thoughtful apps and playful experiences for everyday life.</span></p></div>
+<div><p class="kicker">Independent app studio · Japan</p><h1 id="headline"><span class="ja">日々を、<br>ちょっと楽しく。</span><span class="en" lang="en">A little more joy,<br>every day.</span></h1><p><span class="ja">いぬは Productsは、日々の暮らしに寄り添うアプリや、遊び心のある作品をつくる個人開発ブランドです。</span><span class="en" lang="en">INUHA Products is an independent developer creating thoughtful apps and playful experiences for everyday life.</span></p></div>
 <div class="hero-art"><img class="brand-lockup" src="/assets/inuha-brand-lockup.webp" width="720" height="508" alt="いぬは Products" decoding="async"></div>
 </section>
 <section id="apps" aria-labelledby="apps-heading">
@@ -54,10 +54,10 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{
 <div class="support-grid"><div class="support-card"><h3><span class="ja">お問い合わせ</span><span class="en" lang="en">Contact</span></h3><p><span class="ja">アプリに関するお問い合わせ・ご意見はこちらへ。</span><span class="en" lang="en">Questions or feedback about our apps?</span></p><a href="mailto:inuha.production.05@gmail.com">inuha.production.05@gmail.com</a></div>
 <div class="support-card"><h3><span class="ja">わんにゃん日記の法的情報</span><span class="en" lang="en">Pet Diary legal information</span></h3><p><span class="ja">アプリのプライバシーとご利用条件をご確認いただけます。</span><span class="en" lang="en">Read the app's privacy policy and terms of service.</span></p><a href="/pet-diary-privacy/privacy.html"><span class="ja">プライバシーポリシー</span><span class="en" lang="en">Privacy Policy</span></a><a href="/pet-diary-privacy/terms.html"><span class="ja">利用規約</span><span class="en" lang="en">Terms of Service</span></a></div></div>
 </section></main>
-<footer><div class="shell foot"><span>© 2026 いぬは Products</span><a href="#top"><span class="ja">ページ上部へ</span><span class="en" lang="en">Back to top</span> ↑</a></div></footer>
+<footer><div class="shell foot"><span>© 2026 <span class="ja">いぬは Products</span><span class="en" lang="en">INUHA Products</span></span><a href="#top"><span class="ja">ページ上部へ</span><span class="en" lang="en">Back to top</span> ↑</a></div></footer>
 <script>
 const language=document.getElementById('language');
-function changeLanguage(lang){document.documentElement.lang=lang;language.textContent=lang==='ja'?'EN':'日本語';language.setAttribute('aria-label',lang==='ja'?'Switch to English':'日本語に切り替える');document.title=lang==='ja'?'いぬは Products | 日々を、ちょっと楽しく。':'いぬは Products | A little more joy, every day.';}
+function changeLanguage(lang){document.documentElement.lang=lang;language.textContent=lang==='ja'?'EN':'日本語';language.setAttribute('aria-label',lang==='ja'?'Switch to English':'日本語に切り替える');document.title=lang==='ja'?'いぬは Products | 日々を、ちょっと楽しく。':'INUHA Products | A little more joy, every day.';document.querySelector('.brand').setAttribute('aria-label',lang==='ja'?'いぬは Products':'INUHA Products');}
 language.addEventListener('click',()=>changeLanguage(document.documentElement.lang==='ja'?'en':'ja'));
 </script>
 </body>
